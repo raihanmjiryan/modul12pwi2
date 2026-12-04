@@ -57,9 +57,5 @@
     </div>
 </div>
 
-<div class="mb-3">
-<label class="form-label">Nama Produk</label>
-<input type="text" name="name_product" class="form-control" value="{{old('name_product')}}">
-</div>
 
 @endsection
